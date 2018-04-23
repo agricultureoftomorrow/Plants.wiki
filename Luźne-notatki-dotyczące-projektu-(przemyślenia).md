@@ -8,5 +8,7 @@ Wstępne notatki.
 ***
 
 22.04.2018
-* co z opryskami na pasożyty?
+* Co z opryskami na pasożyty?
+* Czy nie powinniśmy z kamery pobierać obrazu RAW?
+
 
