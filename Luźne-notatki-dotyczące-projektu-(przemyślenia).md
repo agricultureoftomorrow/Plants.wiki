@@ -1,7 +1,12 @@
 Wstępne notatki.
-* ustalić cele i kamienie milowe projektu
-* rozdzielić prace (może mógłbym np zająć się rozpoznawaniem bibliotek do pobierania obrazu, jak to wykorzystać, rasbery???, python???, małe kamery, sterowniki do kamery ???)
-* może warto skontaktować się z kimś z UTP z wydziału rolnictwa w sprawie chwastów (może byliby zainteresowani tematem)
-* oprysk punktowy, co z chwastami jeszcze nierozwiniętymi, skuteczność oprysku
-* nie znam się na opryskach może można by zbudować jakiś ręczny model z dyszą do oprysku żeby zobaczyć jak to działa (pracować nad tym równolegle z pracami programistycznymi)
+* ustalić cele i kamienie milowe projektu - **zrobione**
+* rozdzielić prace (może mógłbym np zająć się rozpoznawaniem bibliotek do pobierania obrazu, jak to wykorzystać, rasbery???, python???, małe kamery, sterowniki do kamery ???) - **omówione - ustalenia rozpisane w projects**
+* może warto skontaktować się z kimś z UTP z wydziału rolnictwa w sprawie chwastów (może byliby zainteresowani tematem) - **omówione, nie warto**
+* oprysk punktowy, co z chwastami jeszcze nierozwiniętymi, skuteczność oprysku - **omówione - opryski stosuje się w pewnych okresach jak dany chwast jest już rozwinięty**
+* nie znam się na opryskach może można by zbudować jakiś ręczny model z dyszą do oprysku żeby zobaczyć jak to działa (pracować nad tym równolegle z pracami programistycznymi) - **omówione - za dyszy weźmie się Krzychu;**
+
+***
+
+22.04.2018
+* co z opryskami na pasożyty?
 
