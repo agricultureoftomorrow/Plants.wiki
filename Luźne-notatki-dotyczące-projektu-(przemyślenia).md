@@ -14,6 +14,7 @@ Wstępne notatki.
 ***
 
 26.04.2018
+
 *jeszcze temat odległy ale poniżej krótki artykuł nt. hydrauliki oraz sterowania zaworami i dyszami opryskującymi 
 http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-tajemnic,971.html
 
