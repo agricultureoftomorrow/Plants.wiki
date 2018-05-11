@@ -20,3 +20,8 @@ Wstępne notatki.
 http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-tajemnic,971.html
 
 *do przemyślenia kwestia czy urządzenie ma działać na istniejącym sprzęcie czy na nowych gratach bo sterowanie zaworami może wpływać znacząco na budowę takiego opryskiwacza 
+***
+11.05.2018
+
+* patryk miziuła - koleś od sztycznej inteligencji
+* biblioteka pytorch
