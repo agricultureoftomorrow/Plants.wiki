@@ -25,7 +25,27 @@ Kolejne kroki:
 - zapisać plik i w wierszu poleceń folderu object_detection wpisać: 
      - **python generate_tfrecord.py --csv_input=data/train_labels.csv  --output_path=data/train.record**
      - **python generate_tfrecord.py --csv_input=data/test_labels.csv  --output_path=data/test.record**
-- w folderze data powinny pojawić się dwa pliki .record
+- w folderze **data** powinny pojawić się dwa pliki .record
+- należy pobrać z repo 
+  https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md model detekcji 
+  obiektu (kilka do wyboru) oraz z repo: 
+  http://download.tensorflow.org/models/object_detection/ssd_mobilenet_v1_coco_11_06_2017.tar.gz
+- pierwszy plik umieścić w folderze **object-detection/training** a drugi w folderze **object-detection**
+- otworzyć pierwszy pobrany plik detekcji: 
+     - przy zmiennej num_class wpisać liczbę obiektów, które będą trenowane
+     - w polu fine_tune_checkpoint: "ssd_mobilenet_v1_coco_11_06_2017/model.ckpt"
+     - dla zmiennej batch_size wpisać ilość zdjęć które maja wchodzić na jeden krok treningowy (im więcej tym wolniejszy 
+       czas jednego kroku)
+- uruchomić skrypt uczenia - w wierszu poleceń folderu **object-detection** wpisać:** python3 train.py --logtostderr -- **
+  **train_dir=training/ --pipeline_config_path=training/ssd_mobilenet_v1_pets.config** (ssd_mobilenet_v1_pets.config to 
+  pobrany przykładowy model detekcji)
+Czas uczenia zależy od karty graficznej. W czasie uczenia obserwuje się ilość utraconych danych loss w czasie kroku treningowego. Początkowo wartość ta może być duża np. 20, a oczekiwana to poniżej 0,1. W czasie uczenia w folderze **training** powstają pliki checkpointowe.
+Po zakończeniu procesu uczenia w wierszu poleceń należy wpisać: **python export_inference_graph.py --input_type image_tensor --pipeline_config_path training/ssd_mobilenet_v1_pets.config --trained_checkpoint_prefix training/model.ckpt-{ostatni numer} --output_directory {nazwa folderu dla modelu}**
 
-**reszta później**
+Wnioski z uczenia modelu:
+- dużo zdjęć dla pojedynczego obiektu
+- zdjęcia nie mogą być zamazane lub przedstawiać obiekt w dużej odległości
+- zdjęcia na różnych tłach
+- wykorzystywać zdjęcia z google images jak i robione przez siebie 
+
 
