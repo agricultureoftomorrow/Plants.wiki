@@ -25,3 +25,7 @@ http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-ta
 
 * patryk miziuła - koleś od sztycznej inteligencji
 * biblioteka pytorch
+***
+16.05.2018
+* wykorzystanie GoPro do robienia zdjęć
+* na jakim poziomie oznaczać obiekt na zdjęciu
