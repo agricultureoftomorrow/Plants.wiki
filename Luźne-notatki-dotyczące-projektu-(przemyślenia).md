@@ -29,3 +29,8 @@ http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-ta
 16.05.2018
 * wykorzystanie GoPro do robienia zdjęć
 * na jakim poziomie oznaczać obiekt na zdjęciu
+***
+
+19.05.2018
+* rozpoznanie chorób warzyw, zbóż - określanie za pomocą obrazu z kamery lub z wykorzystaniem czujników kolorów
+* rozpoznanie szkodników - jeśli szkodnik znajduje się w oku kamery to rozpoznanie nie powinno stanowić problemu, jeśli jednak zasłonięty jest np. liściem, to wówczas powstaje problem. Można wykorzystać termowizje o ile znacząca będzie różnica temperatur między robakiem a rośliną (wówczas rozdzielczość termowizora musiałaby być duża), można rozpoznawać  skutki działania szkodnika czyli np. ubytki w strukturze rośliny i na tej podstawie określać czy szkodnik tam się znajduje czy też nie. Innym typem szkodnika są te, które żerują w glebie np. przy ziemniakach i rozpoznaje się je poprzez pobór fragmentów gleby - jeśli pojazd pobrałby próbkę gleby, dostarczałoby się ją pod oko kamery i wówczas mogłoby następować wyszukiwanie szkodnika.
