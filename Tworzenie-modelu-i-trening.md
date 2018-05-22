@@ -1,5 +1,7 @@
 **Poniższe informacje dotyczą biblioteki tensorflow**
+
 **Windows**
+
 Tensorflow działa w dwóch wersjach- CPU i GPU. Najłatwiej instalować przez pip
  - pip install --upgrade tensorflow
  - pip install --upgrade tensorflow-gpu (WAŻNE - wersja GPU potrzebuje dodatkowych instalacji i nie obsługuje wszystkich 
