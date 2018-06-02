@@ -21,7 +21,7 @@ Kolejnym etapem jest pobranie biblioteki CUDNN. Musi być ona kompatybilna z CUD
 Instalacja libcupti:
 * **sudo apt-get install libcupti-dev**
 
-Dodanie do zmiennej środowiskowej (z terminala ogólnego, nie będą w folderze):
+Dodanie zmiennych środowiskowych w pliku ~/.bashrc:
 * **export PATH=/usr/local/cuda-9.0/bin${PATH:+:${PATH}}**
 * **export LD_LIBRARY_PATH=/usr/local/cuda/lib64:${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}**
 
@@ -32,4 +32,4 @@ Należy zrobić restart terminala i wykonac plecenie:
 Po zainstalowaniu tensorflow można szybko sprawdzić, czy wszystko przebiegło bez problemów odpalając pythona i wpisując:
 * **import tensorflow**
 
-Jeśli nie wyskoczył błąd tzn. że wszystko przebiegło pomyślnie. Czasami może dojść do sytuacji, gdy przy próbie importowania tensorflow wyskoczy **ImportError:libcublas.so.9.0: cannot open shared object file**. Wówczas należy jeszcze raz wyeksportować zmienne środowiskowe.
+Jeśli nie wyskoczył błąd tzn. że wszystko przebiegło pomyślnie. 
