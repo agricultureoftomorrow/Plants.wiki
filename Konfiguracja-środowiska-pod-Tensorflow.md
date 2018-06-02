@@ -33,3 +33,15 @@ Po zainstalowaniu tensorflow można szybko sprawdzić, czy wszystko przebiegło 
 * **import tensorflow**
 
 Jeśli nie wyskoczył błąd tzn. że wszystko przebiegło pomyślnie. 
+
+Następnie można sklonować repo z modelem:
+* **git clone https://github.com/tensorflow/models.git**
+* **sudo apt-get install protobuf-compiler**
+
+Wejść do folderu models/research
+* **protoc object_detection/protos/*.proto --python_out=.**
+* **export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim** (dodałem to też do ~/.bashrc)
+* **sudo python3 setup.py install**
+
+Dalsza część postępowania jest opisana w Tworzeniu modelu na wiki.
+
