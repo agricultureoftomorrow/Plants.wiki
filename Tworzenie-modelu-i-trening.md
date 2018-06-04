@@ -50,4 +50,11 @@ Wnioski z uczenia modelu:
 - zdjęcia na różnych tłach
 - wykorzystywać zdjęcia z google images jak i robione przez siebie 
 
+**Info 04.06.2018**
+* Jest kilka modeli do wyboru jeśli chodzi o tensorflow object detection - https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md
+Różnią się one szybkością określania obiektu oraz precyzyjnością działania. Przekłada się to na sam proces uczenia - inny przebieg będzie miał trening z użyciem ssd_mobilenet a inny z faster_rcnn. 
+* do tej pory pracowałem głównie z modelem ssd_mobielenet_v1_coco i plikiem konfiguracyjnym od niego ssd_mobilenet_v1_pets.config. Sam proces startu uczenia można określić jako bezproblemowy, jednak efekty treningu są dyskusyjne - total loss mieścił się między 0,5 a 0,9. Czasem był również powyżej 1. W niektórych materiałach pisano, że musi być on poniżej 0,1, jednak w wyniku researchu określiłem, że wszystko zależy własnie od modelu i pliku .config. Dla faster_rcnn powinno się zejść poniżej 0,1, zaś dla ssd_mobilenet wystarczy ok 1.
+* model faster_rcnn_inception_v2_coco sprawia problem przy próbie uruchomienia treningu. Rzucany jest błąd, którego nie udało się mi naprawić, mimo postępowania wg instrukcji użytkowników. Postaram się wypróbować inne modele z serii faster_rcnn i zobaczę, czy błąd również występuje.
+* Większość info dla object detection dotyczy jednego obiektu. Z reaserchu wywnioskowałem, że jeśli w wyuczonym modelu jest tylko jedna klasa, to inne znalezione obiekty również będą klasyfikowane jako ten obiekt. Aby odróżniać obiekty musi być więcej klas.
+* W weekend zrobiłem model dla rozróżnienia kart korzystając z jednego z tutoriali. Jedynie zmieniłem model i plik .config, ponieważ faster_rcnn_inception_v2_coco nie chciał współpracować. Zrobiłem ok 60k kroków treningowych. W najbliższym czasie przetestuje ten model 
 
