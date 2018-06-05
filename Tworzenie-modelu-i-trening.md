@@ -58,3 +58,7 @@ Różnią się one szybkością określania obiektu oraz precyzyjnością dział
 * Większość info dla object detection dotyczy jednego obiektu. Z reaserchu wywnioskowałem, że jeśli w wyuczonym modelu jest tylko jedna klasa, to inne znalezione obiekty również będą klasyfikowane jako ten obiekt. Aby odróżniać obiekty musi być więcej klas.
 * W weekend zrobiłem model dla rozróżnienia kart korzystając z jednego z tutoriali. Jedynie zmieniłem model i plik .config, ponieważ faster_rcnn_inception_v2_coco nie chciał współpracować. Zrobiłem ok 60k kroków treningowych. W najbliższym czasie przetestuje ten model 
 
+**Info 05.06.2018**
+* Przetestowałem stworzony przez weekend model oparty na ssd_mobilenet_v1_coco i pliku conf ssd_mobilenet_v1_pets.config. W modelu zapisanych było 8 klas (karty do gry). Rozpoznało 7. Zdjęcia do trenowania modelu robione były z bliskiej odległości i z bliskiej odległości rozpoznawane były karty podczas testu. Zauważyłem, że znaczenie może mieć również to, aby przedmioty do rozpoznania ustawiane były w różnych pozycjach podczas robienia zdjęć.
+* Odpaliłem trening modelu przy pomocy ssdlite_mobilenet. W pliku config ustawiłem batch_size na 24 czyli 24 zdjęcia wchodzą na jeden krok treningowy. Czas kroku wówczas rośnie. Poprzednio batch_size wynosił 8. Dziś przetestuje model.
+
