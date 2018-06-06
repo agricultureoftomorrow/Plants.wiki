@@ -62,3 +62,6 @@ Różnią się one szybkością określania obiektu oraz precyzyjnością dział
 * Przetestowałem stworzony przez weekend model oparty na ssd_mobilenet_v1_coco i pliku conf ssd_mobilenet_v1_pets.config. W modelu zapisanych było 8 klas (karty do gry). Rozpoznało 7. Zdjęcia do trenowania modelu robione były z bliskiej odległości i z bliskiej odległości rozpoznawane były karty podczas testu. Zauważyłem, że znaczenie może mieć również to, aby przedmioty do rozpoznania ustawiane były w różnych pozycjach podczas robienia zdjęć.
 * Odpaliłem trening modelu przy pomocy ssdlite_mobilenet. W pliku config ustawiłem batch_size na 24 czyli 24 zdjęcia wchodzą na jeden krok treningowy. Czas kroku wówczas rośnie. Poprzednio batch_size wynosił 8. Dziś przetestuje model.
 
+**Info 06.06.2018**
+* Przetestowałem model oparty na ssdlite_mobilenet. Efekt gorszy aniżeli w przypadku ssd_mobilenet. Kroków treningowych było ok 15k przy batch_size 24, co można porównać do 60k przy batch_size 8 jaki zastosowałem przy ssd_mobilenet (przynajmniej ja to tak interpretuje)
+* w najbliższy weekend włączę trenowanie modelu na ssd_mobilenet_v2_coco ale z batch_size 24 i przeprowadze ok 100k kroków treningowych (jeszcze zastanowię się czy puścić karty czy jednak coś innego, np owoce/warzywa). Proces uczenia trwałby ok 23 godzin.
