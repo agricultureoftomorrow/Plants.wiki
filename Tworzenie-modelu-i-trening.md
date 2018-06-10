@@ -65,3 +65,8 @@ Różnią się one szybkością określania obiektu oraz precyzyjnością dział
 **Info 06.06.2018**
 * Przetestowałem model oparty na ssdlite_mobilenet. Efekt gorszy aniżeli w przypadku ssd_mobilenet. Kroków treningowych było ok 15k przy batch_size 24, co można porównać do 60k przy batch_size 8 jaki zastosowałem przy ssd_mobilenet (przynajmniej ja to tak interpretuje)
 * w najbliższy weekend włączę trenowanie modelu na ssd_mobilenet_v2_coco ale z batch_size 24 i przeprowadze ok 100k kroków treningowych (jeszcze zastanowię się czy puścić karty czy jednak coś innego, np owoce/warzywa). Proces uczenia trwałby ok 23 godzin.
+
+**Info 10.06.2018**
+* Zdjęcia użyte w procesie uczenia sieci nie mogą być zbyt duże (właściwie to powinny być jak najmniejsze) ponieważ zwiększa to zdecydowanie zużycie pamięci. W czasie jednej z prób użyto zdjęć o wielkości ok 200 kb. Po około 6k kroków treningowych zużyto 12 g ramu i proces został przerwany
+* Przeprowadzono test z treningiem modelu kart. Proces uczenia trwał ok 14h, 182k kroków treningowych, batch size = 8. Widać postęp przy rozpoznawaniu obiektów. Nie rozpoznaje jedynie karty Damy - może to mieć związek z pomyłką przy przypisaniu etykiety do zdjęcia.
+* Występuje problem przy próbie zastosowania innego modelu aniżeli ssd. Na tą chwilę prawdopodobną przyczyną jest błąd pythona3.
