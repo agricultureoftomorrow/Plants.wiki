@@ -70,3 +70,6 @@ Różnią się one szybkością określania obiektu oraz precyzyjnością dział
 * Zdjęcia użyte w procesie uczenia sieci nie mogą być zbyt duże (właściwie to powinny być jak najmniejsze) ponieważ zwiększa to zdecydowanie zużycie pamięci. W czasie jednej z prób użyto zdjęć o wielkości ok 200 kb. Po około 6k kroków treningowych zużyto 12 g ramu i proces został przerwany
 * Przeprowadzono test z treningiem modelu kart. Proces uczenia trwał ok 14h, 182k kroków treningowych, batch size = 8. Widać postęp przy rozpoznawaniu obiektów. Nie rozpoznaje jedynie karty Damy - może to mieć związek z pomyłką przy przypisaniu etykiety do zdjęcia.
 * Występuje problem przy próbie zastosowania innego modelu aniżeli ssd. Na tą chwilę prawdopodobną przyczyną jest błąd pythona3.
+
+**Info 12.06.2018**
+* Udało się uruchomić trening modelu na faster_rcnn! Uruchomić można go za pomocą pythona 2. Python 3 wyrzuca błędy. Batch size ustawiony jest na 1! Przy ustawieniu 8 wyrzuca błąd (sprawdzę później czy da się wstawić inną wartość). Od początku widać, że ilośc gubionych danych jest zdecydowanie mniejsza.
