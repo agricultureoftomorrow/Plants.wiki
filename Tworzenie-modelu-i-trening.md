@@ -72,4 +72,8 @@ Różnią się one szybkością określania obiektu oraz precyzyjnością dział
 * Występuje problem przy próbie zastosowania innego modelu aniżeli ssd. Na tą chwilę prawdopodobną przyczyną jest błąd pythona3.
 
 **Info 12.06.2018**
-* Udało się uruchomić trening modelu na faster_rcnn! Uruchomić można go za pomocą pythona 2. Python 3 wyrzuca błędy. Batch size ustawiony jest na 1! Przy ustawieniu 8 wyrzuca błąd (sprawdzę później czy da się wstawić inną wartość). Od początku widać, że ilośc gubionych danych jest zdecydowanie mniejsza.
+* Udało się uruchomić trening modelu na faster_rcnn! Uruchomić można go za pomocą pythona 2. Python 3 wyrzuca błędy. Batch size ustawiony jest na 1! Przy ustawieniu 8 wyrzuca błąd (sprawdzę później czy da się wstawić inną wartość). Od początku widać, że ilość gubionych danych jest zdecydowanie mniejsza.
+
+**Info 13.06.2018**
+* Test modelu pozytywny. Trening trwał 4,5h w czasie których wykonano ok 80k kroków treningowych. Rozpoznaniu obiektów wydaje się być precyzyjniejsze. Problem występował z marchwią - zdjęć w bazie było najmniej i wszystkie pochodziły z mojego wykonania (nie pobierane z sieci). Problem może zostać rozwiązany poprzez dodanie nowych zdjęć i dłuższy trening.
+* Problematyczne jest opóźnienie, które występuje podczas detekcji na tym modelu. Widać wyraźne spowolnienie - nie chodzi tylko o wykrycie obiektów, ale też opóźnienia w samym obrazie. Należałoby przeprowadzić porównanie na modelu wygenerowanym przy pomocy ssd_mobilenet i faster_rcnn dla tych samych zdjęć i sprawdzić delay (porównałem tylko z modelem ssd dla kart i tam widać, że problem delayu nie występuje). 
