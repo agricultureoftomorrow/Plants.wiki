@@ -41,3 +41,7 @@ http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-ta
 * Należy zastanowić się nad kamerą - jakiej jakości obraz powinien być dostarczony, aby rozpoznanie było jak najlepsze, jaki zakres widoczności powinna mieć taka kamera - chwast można rozpoznać z większej odległości aniżeli np. szkodnika lub zmiany chorobowe.
 * Trzeba by się zastanowić nad tym czy jakość zdjęć użytych to treningu modelu ma duży wpływ na późniejsze działanie. Przy moich możliwościach sprzętowych, zdjęcia muszą być jak najmniejsze, ponieważ w przeciwnym wypadku nie starczy pamięci ram podczas treningu. Jednak gdyby dysponować odpowiednio wydajną jednostką, to wówczas taki proces uczenia byłby możliwy. Większa szczegółowość zdjęcia mogłaby pozwolić na łatwiejsze wykrywanie obiektów.
 *** 
+
+16.06.2018
+* Pomysłem do rozważenia jest detekcja nie obrazu bezpośrednio ze streamu (online) tylko plików video. Przykładowo dron przelatuje nad uprawami i nagrywa film. Film ten jest później obrabiany przez SI, gdzie klasyfikuje poszczególne elementy uprawy wraz nieprawidłowościami. Musiałoby to być sparowane z dokładną geolokalizacją. Pomysł do rozważenia, ponieważ nie zawsze użytkownik będzie miał czas online oglądać video online z drona. Raczej interesowałby go efekt, czyli analiza jego upraw. Gdyby zastosować tą koncepcję wówczas nie przeszkadzałby delay występujący przy typie modelu faster_rcnn.
+***
