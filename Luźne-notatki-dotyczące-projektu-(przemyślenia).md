@@ -45,3 +45,6 @@ http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-ta
 16.06.2018
 * Pomysłem do rozważenia jest detekcja nie obrazu bezpośrednio ze streamu (online) tylko plików video. Przykładowo dron przelatuje nad uprawami i nagrywa film. Film ten jest później obrabiany przez SI, gdzie klasyfikuje poszczególne elementy uprawy wraz nieprawidłowościami. Musiałoby to być sparowane z dokładną geolokalizacją. Pomysł do rozważenia, ponieważ nie zawsze użytkownik będzie miał czas online oglądać video online z drona. Raczej interesowałby go efekt, czyli analiza jego upraw. Gdyby zastosować tą koncepcję wówczas nie przeszkadzałby delay występujący przy typie modelu faster_rcnn.
 ***
+
+17.06.2018
+* Trzeba spróbować wykorzystać trenowanie modelu przy pomocy chmury (google, amazon itp.). Ciężko będzie na ta chwilę zbudować silną jednostkę obliczeniową do głębokiego uczenia. Być może lepszym rozwiązaniem będzie płacić za uczenie dostawcy usług. Trzeba koniecznie rozpoznać temat, ponieważ przyspieszy to prace.
