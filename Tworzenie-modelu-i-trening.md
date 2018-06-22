@@ -77,3 +77,7 @@ Różnią się one szybkością określania obiektu oraz precyzyjnością dział
 **Info 13.06.2018**
 * Test modelu pozytywny. Trening trwał 4,5h w czasie których wykonano ok 80k kroków treningowych. Rozpoznaniu obiektów wydaje się być precyzyjniejsze. Problem występował z marchwią - zdjęć w bazie było najmniej i wszystkie pochodziły z mojego wykonania (nie pobierane z sieci). Problem może zostać rozwiązany poprzez dodanie nowych zdjęć i dłuższy trening.
 * Problematyczne jest opóźnienie, które występuje podczas detekcji na tym modelu. Widać wyraźne spowolnienie - nie chodzi tylko o wykrycie obiektów, ale też opóźnienia w samym obrazie. Należałoby przeprowadzić porównanie na modelu wygenerowanym przy pomocy ssd_mobilenet i faster_rcnn dla tych samych zdjęć i sprawdzić delay (porównałem tylko z modelem ssd dla kart i tam widać, że problem delayu nie występuje). 
+
+**Update**
+
+Opóźnienie spowodowane jest najprawdopodobniej brakiem wystarczającej mocy przy obróbce materiału (stream, plik video). Testy wykonywałem na laptopie (obecność kamerki). Z informacji wynika, że model ssd_mobilenet jest przeznaczony dla układów wolnych, natomiast faster_rcnn, dla dysponujacych odpowiednią mocą obliczeniową
