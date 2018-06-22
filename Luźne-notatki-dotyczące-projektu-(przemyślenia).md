@@ -48,3 +48,7 @@ http://www.farmer.pl/technika-rolnicza/serwis-czesci-osprzet/opryskiwacze-bez-ta
 
 17.06.2018
 * Trzeba spróbować wykorzystać trenowanie modelu przy pomocy chmury (google, amazon itp.). Ciężko będzie na ta chwilę zbudować silną jednostkę obliczeniową do głębokiego uczenia. Być może lepszym rozwiązaniem będzie płacić za uczenie dostawcy usług. Trzeba koniecznie rozpoznać temat, ponieważ przyspieszy to prace.
+***
+
+22.06.2018
+* Należy rozeznać temat dobrego przygotowania zdjęć do uczenia - np. w przypadku chwastów - czy dokonać podziału przy tworzeniu klas z zależności od fazy rozwoju chwasta? Być może należałoby stworzyć kilka klas dla jednej odmiany - po wykiełkowaniu, ukształtowany, kwiat. Podobnie zresztą zrobić jeśli implementowałoby się rozpoznawanie odmian zbóż.  
