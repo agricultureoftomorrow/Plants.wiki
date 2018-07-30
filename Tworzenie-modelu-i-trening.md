@@ -19,7 +19,7 @@ Kolejne kroki:
 - utworzyć folder **images** i skopiować do niego foldery **train** i **test**
 - foldery **data, training, images** skopiować do skopiowanego repo https://github.com/tensorflow/models do models- 
   master/models/research/object-detection
-- odtworzyć wiersz poleceń w folderze **object-detection** i uruchomić skrypt: **python xml_to_csv.py** (jeżeli wszystko zakończy 
+- odtworzyć wiersz poleceń w folderze **object-detection** i uruchomić skrypt: **python xml_to_csv.py** (plik **python xml_to_csv.py** i **generate_tfrecord.py** znajduje się na tym repozytorium https://github.com/datitran/raccoon_dataset) (jeżeli wszystko zakończy 
   się powodzeniem powinien pojawić się komunikat success i w folderze **data** powstaną dwa pliki csv)
 - otworzyć plik **generate_tfrecord.py**
 - w metodzie **class_text_to_int(row_label)** dokonać modyfikacji: instrukcje warunkowe dopasować do swojego modelu 
