@@ -1,5 +1,7 @@
 * Wstęp do uczenia maszynowego
+
 https://developers.google.com/machine-learning/crash-course
+
 * Przydatne linki do uczenia się tensorflow:
 
 https://www.youtube.com/watch?v=tYYVSEHq-io&t=2243s
